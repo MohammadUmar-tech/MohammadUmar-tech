@@ -8,13 +8,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Umar+%F0%9F%91%8B;Aspiring+SDE+Intern;Backend+%26+Distributed+Systems+Enthusiast;800%2B+DSA+problems+solved;CSE+Undergrad+%40+IIIT+Bhagalpur" alt="Typing introduction" />
 </p>
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech in Computer Science & Engineering at **IIIT Bhagalpur** (2024 – 2028)
-- ⚙️ I enjoy building backends: REST APIs, job queues, caching and real-time systems
-- 🤖 Exploring AI and LLM applications
-- 🧩 Solved **800+ problems** and joined **40+ timed contests**
-- 💼 Looking for **SDE internship** opportunities
+I'm a Computer Science and Engineering student at IIIT Bhagalpur, passionate about backend engineering, distributed systems, problem-solving, and exploring Agentic AI.
+
+- 🎓 B.Tech in Computer Science & Engineering — IIIT Bhagalpur (2024–2028)
+- 💻 Aspiring Software Development Engineer Intern
+- ⚙️ Focused on Backend Development and Distributed Systems
+- 🧠 Solved 800+ DSA problems
+- 🤖 Exploring Agentic AI, LLM-based workflows, and intelligent automation
+- 🚀 Interested in building scalable and reliable applications
 
 ## 🛠️ Tech Stack
 
