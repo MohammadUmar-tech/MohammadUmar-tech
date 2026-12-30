@@ -1,203 +1,78 @@
-&#x20;\<div align="center">
+<!-- Replace every YOUR_USERNAME with your GitHub username, and YOUR_LINKEDIN with your LinkedIn ID -->
 
-\<!-- ================= BANNER ================= -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Mohammad%20Umar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Backend%20%7C%20Distributed%20Systems%20%7C%20DSA&descSize=20&descAlignY=58&animation=fadeIn" alt="Mohammad Umar banner" />
+</p>
 
-\<img src="./github-banner.gif" width="100%" alt="Mohammad Umar - Backend Developer and Agentic AI"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Umar+%F0%9F%91%8B;Aspiring+SDE+Intern;Backend+%26+Distributed+Systems+Enthusiast;800%2B+DSA+problems+solved;CSE+Undergrad+%40+IIIT+Bhagalpur" alt="Typing introduction" />
+</p>
 
-\<br/>
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:techumar075@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=2c5364" alt="Profile views" />
+</p>
 
-# 👋 Hi, I'm Mohammad Umar
+## 🚀 About Me
 
-### Backend Developer | DSA | Agentic AI
+- 🎓 B.Tech in Computer Science & Engineering at **IIIT Bhagalpur** (2024 – 2028)
+- ⚙️ I enjoy building backends: REST APIs, job queues, caching and real-time systems
+- 🤖 Exploring AI and LLM applications
+- 🧩 Solved **800+ problems** and joined **40+ timed contests**
+- 💼 Looking for **SDE internship** opportunities
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Development+%26+System+Design;Data+Structures+%26+Algorithms;Exploring+Agentic+AI+Workflows;Building+Scalable+Applications](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=2500\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Backend+Development+%26+System+Design;Data+Structures+%26+Algorithms;Exploring+Agentic+AI+Workflows;Building+Scalable+Applications)" alt="Typing SVG"/>
+## 🛠️ Tech Stack
 
-\<br/>
+**Languages**
 
-\<a href="[https://github.com/MohammadUmar-tech](https://github.com/MohammadUmar-tech)">
-\<img src="[https://img.shields.io/badge/GitHub-MohammadUmar--tech-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohammadUmar--tech-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/mohammad-umar-3b0b4a345/](https://www.linkedin.com/in/mohammad-umar-3b0b4a345/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts" alt="C++, Python, JavaScript, TypeScript" />
 
-\</div>
+**Backend & Databases**
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,express,redis,mongodb" alt="Node.js, Express, Redis, MongoDB" />
 
-## 👨‍💻 About Me
+![BullMQ](https://img.shields.io/badge/BullMQ-B22222?style=for-the-badge)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
-I'm a Computer Science and Engineering student at **IIIT Bhagalpur**, passionate about backend engineering, distributed systems, problem-solving, and exploring Agentic AI.
+**Frontend**
 
-- 🎓 B.Tech in Computer Science & Engineering — IIIT Bhagalpur (2024–2028)
-- 💻 Aspiring Software Development Engineer Intern
-- ⚙️ Focused on Backend Development and Distributed Systems
-- 🧠 Solved **800+ DSA problems**
-- 🤖 Exploring Agentic AI, LLM-based workflows, and intelligent automation
-- 🚀 Interested in building scalable and reliable applications
+<img src="https://skillicons.dev/icons?i=react,redux,html,css" alt="React, Redux, HTML, CSS" />
 
----
+**AI & LLM**
 
-# 🧰 The ToolKit
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-555555?style=for-the-badge)
 
-## 💻 Languages
+**Tools**
 
-\<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=cpp,python,javascript,typescript,html,css&theme=dark](https://skillicons.dev/icons?i=cpp,python,javascript,typescript,html,css\&theme=dark)" />
-
-\</div>
-
-## ⚙️ Technologies and Frameworks
-
-\<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,react,redux,mongodb,redis,mysql,docker&theme=dark](https://skillicons.dev/icons?i=nodejs,express,react,redux,mongodb,redis,mysql,docker\&theme=dark)" />
-
-\</div>
-
-### Backend Technologies
-
-\<div align="left">
-
-\<img src="[https://img.shields.io/badge/RESTful_APIs-Backend-005571?style=for-the-badge](https://img.shields.io/badge/RESTful_APIs-Backend-005571?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Socket.IO-Realtime-black?style=for-the-badge&logo=socketdotio](https://img.shields.io/badge/Socket.IO-Realtime-black?style=for-the-badge\&logo=socketdotio)"/>
-\<img src="[https://img.shields.io/badge/BullMQ-Job_Queues-orange?style=for-the-badge](https://img.shields.io/badge/BullMQ-Job_Queues-orange?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge\&logo=jsonwebtokens)"/>
-\<img src="[https://img.shields.io/badge/Zod-Validation-3068B7?style=for-the-badge](https://img.shields.io/badge/Zod-Validation-3068B7?style=for-the-badge)"/>
-
-\</div>
-
-### Agentic AI
-
-\<div align="left">
-
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/LangGraph-2E6E5E?style=for-the-badge&logo=langgraph&logoColor=white](https://img.shields.io/badge/LangGraph-2E6E5E?style=for-the-badge\&logo=langgraph\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge\&logo=anthropic\&logoColor=white)"/>
-
-\</div>
-
-## 🔧 Tools
-
-\<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,docker&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode,docker\&theme=dark)" />
-
-\</div>
-
----
-
-## 🧠 Data Structures & Algorithms
-
-\<div align="left">
-
-\<img src="[https://img.shields.io/badge/800%2B-Problems_Solved-00C853?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/800%2B-Problems_Solved-00C853?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/40%2B-Coding_Contests-2962FF?style=for-the-badge](https://img.shields.io/badge/40%2B-Coding_Contests-2962FF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/CodeChef-2★-B87333?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-2★-B87333?style=for-the-badge\&logo=codechef\&logoColor=white)"/>
-
-\<br/>\<br/>
-
-\<a href="[https://leetcode.com/](https://leetcode.com/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a> \<a href="[https://codeforces.com/](https://codeforces.com/)"> \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/> \</a> \<a href="[https://www.codechef.com/](https://www.codechef.com/)"> \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)"/> \</a> \<a href="[https://www.geeksforgeeks.org/](https://www.geeksforgeeks.org/)"> \<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)"/> \</a>
-
-\</div>
-
----
+<img src="https://skillicons.dev/icons?i=git,github,postman,docker" alt="Git, GitHub, Postman, Docker" />
 
 ## 📚 CS Fundamentals
 
-\<div align="left">
+`Data Structures & Algorithms` `OOP` `Operating Systems` `DBMS` `Computer Networks` `Complexity Analysis` `System Design Basics`
 
-\<img src="[https://img.shields.io/badge/Data_Structures\_%26_Algorithms-00599C?style=for-the-badge](https://img.shields.io/badge/Data_Structures_%26_Algorithms-00599C?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Object_Oriented_Programming-7C3AED?style=for-the-badge](https://img.shields.io/badge/Object_Oriented_Programming-7C3AED?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/DBMS-16A34A?style=for-the-badge](https://img.shields.io/badge/DBMS-16A34A?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Operating_Systems-F97316?style=for-the-badge](https://img.shields.io/badge/Operating_Systems-F97316?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Computer_Networks-0284C7?style=for-the-badge](https://img.shields.io/badge/Computer_Networks-0284C7?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Complexity_Analysis-DB2777?style=for-the-badge](https://img.shields.io/badge/Complexity_Analysis-DB2777?style=for-the-badge)"/>
+## 🏆 Problem Solving & Activities
 
-\</div>
+- LeetCode, Codeforces, CodeChef (2⭐) and GeeksforGeeks
+- Built prototypes in **5+ hackathons**
+- Completed the **FFE FLY “Finding the Leader in You”** program
 
----
+## 📊 GitHub Stats
 
-## 🎓 Education
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-\<div align="left">
-
-### Indian Institute of Information Technology, Bhagalpur
-
-**B.Tech — Computer Science & Engineering**
-
-📅 August 2024 – May 2028 (Expected)
-
-📊 CGPA: 7.88
-
-\</div>
-
----
-
-## 🏆 Achievements & Leadership
-
-\<div align="left">
-
-\<img src="[https://img.shields.io/badge/5%2B-Hackathons-2563EB?style=for-the-badge](https://img.shields.io/badge/5%2B-Hackathons-2563EB?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/FFE_FLY-Leadership_Program-F59E0B?style=for-the-badge](https://img.shields.io/badge/FFE_FLY-Leadership_Program-F59E0B?style=for-the-badge)"/>
-
-\</div>
-
-- 🧩 Participated in 5+ hackathons.
-- 🤝 Completed the FFE FLY “Finding the Leader in You” program by Foundation For Excellence.
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=MohammadUmar-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MohammadUmar-tech\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img height="180" src="[https://github-readme-streak-stats.herokuapp.com/?user=MohammadUmar-tech&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=MohammadUmar-tech\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>\<br/>
-
-\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadUmar-tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadUmar-tech\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
-
----
-
-## 📈 Contribution Graph
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=MohammadUmar-tech&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=MohammadUmar-tech\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
-
-\</div>
-
----
-
-## 🤝 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/mohammad-umar-3b0b4a345/](https://www.linkedin.com/in/mohammad-umar-3b0b4a345/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Mohammad_Umar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Mohammad_Umar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/MohammadUmar-tech](https://github.com/MohammadUmar-tech)">
-\<img src="[https://img.shields.io/badge/GitHub-MohammadUmar--tech-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-MohammadUmar--tech-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<a href="mailto\:techumar075\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-### ⚡ BUILD • LEARN • AUTOMATE • INNOVATE
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:06B6D4\&height=100\&section=footer)"/>
-
-\</div>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" alt="Footer" />
+</p>
